@@ -1,16 +1,31 @@
-# React + Vite
+# ללא הכנה · Lelo Hachana ("No Prep")
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Spin a random topic and talk about it, with no preparation. A small web app for practicing impromptu speaking in Hebrew: explaining science, math and big ideas out loud, on the spot.
 
-Currently, two official plugins are available:
+**▶ Try it: [lelo-hachana.vercel.app](https://lelo-hachana.vercel.app)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it does
 
-## React Compiler
+- **Spin for a topic.** A quick shuffle picks one of 196 topics, ending with a burst of confetti. Press **Space** to spin again.
+- **Two modes.**
+  - **Off the cuff:** everyday topics you can talk about right away, like the Monty Hall problem or the birthday paradox.
+  - **Deep research:** harder topics worth a real explanation, like Gödel's incompleteness theorems or Nash equilibrium.
+- **11 categories:** math & logic, computer science, physics & astronomy, chemistry, biology, economics, psychology, philosophy, history, earth sciences, and a general mix.
+- **Speaking timer** with 1, 2, 3 or 5 minutes.
+- **Sound effects** generated in the browser with the Web Audio API (no audio files), with a mute button.
+- Fully in Hebrew, with a right-to-left layout.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built with
 
-## Expanding the Oxlint configuration
+`React 19` `Vite` `Tailwind CSS 4` `Web Audio API` `Vercel`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run it locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+The topics live in [`src/data/topics.js`](src/data/topics.js). To add a topic, give it an `id`, a `title`, a `category` and a `mode` (`off_the_cuff` or `deep_research`).
